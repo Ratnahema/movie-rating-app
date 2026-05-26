@@ -19,7 +19,7 @@ const MovieCard = ({ movie, onClick }) => {
           <span
             key={i}
             onClick={(e) => {
-              e.stopPropagation(); // Prevent trailer from opening
+              e.stopPropagation(); 
               setRating(i);
             }}
             className={i <= rating ? 'star filled' : 'star'}

@@ -119,3 +119,60 @@ button:hover {
     opacity: 0;
   }
 }
+
+/* Add these to the bottom of your existing App.css */
+
+.user-bar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.logout-btn {
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  background-color: transparent;
+  border: 1px solid #e50914;
+  color: #e50914;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s, color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #e50914;
+  color: white;
+}
+/* Add these to the bottom of your existing App.css */
+
+.user-bar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.logout-btn {
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  background-color: transparent;
+  border: 1px solid #e50914;
+  color: #e50914;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s, color 0.2s;
+}
+
+.logout-btn:hover {
+  background-color: #e50914;
+  color: white;
+}
